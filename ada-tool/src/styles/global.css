@@ -1,0 +1,10 @@
+body {
+    background-image: url("../../public/background.png");
+    background-size: cover;
+    background-repeat: repeat;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
